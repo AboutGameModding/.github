@@ -4,6 +4,8 @@
 
 ## 项目入口
 
+- [SmoothCamera](https://github.com/Game-Challenge/SmoothCamera) · Gorilla Tag 第一人称视角与镜头平滑模组
+
 - [DXHRDC-GFX](https://github.com/AboutGameModding/DXHRDC-GFX)
 - [Illusion-Overlay-Mods](https://github.com/AboutGameModding/Illusion-Overlay-Mods)
 - [IllusionFixes](https://github.com/AboutGameModding/IllusionFixes)
