@@ -8,7 +8,7 @@
 
 - [DXHRDC-GFX](https://github.com/AboutGameModding/DXHRDC-GFX)
 - [Illusion-Overlay-Mods](https://github.com/AboutGameModding/Illusion-Overlay-Mods)
-- [IllusionFixes](https://github.com/AboutGameModding/IllusionFixes)
+- [IllusionFixes](https://github.com/AboutGameModding/IllusionFixes) · 修复 Koikatsu 等游戏的模组兼容与运行问题
 - [IllusionModdingAPI](https://github.com/AboutGameModding/IllusionModdingAPI)
 - [KK_Plugins](https://github.com/AboutGameModding/KK_Plugins)
 - [KKManager](https://github.com/AboutGameModding/KKManager)
